@@ -1,0 +1,82 @@
+#title{
+    background-color: rgb(167, 245, 137);
+}
+#Sub-title{
+    font-size: 50px;
+    color: aliceblue;
+    align-items: center;
+    margin: auto;
+    width: 900px;
+
+}
+#tittle-image{
+    width: 500PX;
+    height: 500PX;
+    align-items: center;
+    margin: auto;
+    border-radius: 250PX;
+    box-shadow:1px 1px 20px 10px tomato ;
+    animation: move 3s ease-in-out infinite;
+    
+}
+
+@keyframes move{
+    0%{
+        transform: translateY(0px);
+    }
+    50%{
+        transform: translateY(-20px);
+    }
+    100%{
+        transform: translateY(0px);
+    }
+}
+
+.subnev1{
+    display: flex;
+    justify-content: space-around;
+    height: 800px;
+   align-items: center;
+}
+.subnev2{
+    margin-top: 50px;
+}
+
+#header1{
+    position: relative;
+    height: 1000px;
+    overflow: hidden;
+}
+
+/* শুধু background */
+#nevber{
+    position: absolute;
+    inset: 0;
+    background-image: url(./images/1328396.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    filter: blur(5px);
+    transform: scale(1.1);
+
+    z-index: 0;
+}
+
+/* content */
+.nav-content{
+    position: relative;
+    z-index: 1;
+    color: white;
+    text-align: center;
+    align-items: center;
+}
+.btn{
+    margin-top: 30px;
+   font-family: 'Poppins', sans-serif;
+   font-size: 20px;
+   font-weight: 600;
+   border-radius: 10px;
+   padding: 10px 30px;
+   background: linear-gradient(0deg, rgb(186, 238, 43) ,rgb(61, 243, 107));
+}
